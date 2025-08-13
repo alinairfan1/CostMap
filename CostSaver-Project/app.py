@@ -200,4 +200,4 @@ def recommend():
 
 if __name__ == '__main__':
     app.run(debug=True)
-# META_HISTORY: chore: clean up unused imports and standardize formatting
+# META_HISTORY: fix: resolve edge case in budget filtering
