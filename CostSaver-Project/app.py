@@ -200,4 +200,4 @@ def recommend():
 
 if __name__ == '__main__':
     app.run(debug=True)
-# META_HISTORY: style: update python docstrings for clarity
+# META_HISTORY: refactor: optimize KNN performance in recommend_cities
