@@ -200,4 +200,4 @@ def recommend():
 
 if __name__ == '__main__':
     app.run(debug=True)
-# META_HISTORY: chore: remove debug logging
+# META_HISTORY: fix: correct penalty calculation in SmartSaver score
