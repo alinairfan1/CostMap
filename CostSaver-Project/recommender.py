@@ -160,4 +160,4 @@ def generate_cluster_map():
         color_discrete_map=color_map,
     )
 
-# META_HISTORY: chore: clean up unused imports and standardize formatting
+# META_HISTORY: refactor: extract helper function for cluster mapping
