@@ -160,4 +160,4 @@ def generate_cluster_map():
         color_discrete_map=color_map,
     )
 
-# META_HISTORY: refactor: optimize KNN performance in recommend_cities
+# META_HISTORY: feat: update data scaling logic for better accuracy
