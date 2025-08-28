@@ -160,4 +160,4 @@ def generate_cluster_map():
         color_discrete_map=color_map,
     )
 
-# META_HISTORY: fix: correct penalty calculation in SmartSaver score
+# META_HISTORY: fix: resolve edge case in budget filtering
