@@ -200,4 +200,4 @@ def recommend():
 
 if __name__ == '__main__':
     app.run(debug=True)
-# META_HISTORY: feat: update data scaling logic for better accuracy
+# META_HISTORY: fix: correct penalty calculation in SmartSaver score
